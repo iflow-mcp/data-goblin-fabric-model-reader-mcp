@@ -1,0 +1,46 @@
+# Fabric Model Reader MCP
+
+[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![MCP](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://github.com/anthropics/mcp)
+[![License](https://img.shields.io/badge/license-Non--Commercial-red.svg)](LICENSE)
+
+Basic single-file MCP server for reading and analyzing Fabric semantic models.
+
+## Quick Start
+
+1. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+2. Configure your MCP client to use this server. Example for VS Code:
+```json
+{
+  "mcpServers": {
+    "fabric-model-reader": {
+      "command": "python3",
+      "args": ["path/to/fabric-model-reader-mcp.py"]
+    }
+  }
+}
+```
+
+3. Authenticate using one of the supported methods:
+- Personal Access Token
+- Azure CLI
+
+4. Start using the server through your MCP client.
+
+5. For convenient use, you should use the Fabric Workspace Reader MCP server.
+
+
+## AI References
+Code and docs were created with the help of the following AI models:
+- Claude Opus 4.0
+- Claude Sonnet 4.0
+- Gemini 2.5
+
+
+## Disclaimer
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE USER ASSUMES ALL RESPONSIBILITY AND RISK FOR THE USE OF THIS SOFTWARE.
