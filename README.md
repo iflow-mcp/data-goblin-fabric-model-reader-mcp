@@ -31,7 +31,7 @@ pip install -r requirements.txt
 
 4. Start using the server through your MCP client.
 
-5. For convenient use, you should use the Fabric Workspace Reader MCP server.
+5. For convenient use, you should use the [Fabric Workspace Reader MCP server](https://github.com/data-goblin/fabric-workspace-reader-mcp) and other supported Microsoft Fabric MCP servers.
 
 
 ## AI References
