@@ -12,9 +12,16 @@ Basic single-file MCP server for reading and analyzing Fabric semantic models. A
 ## Quick Start
 
 ### For Claude Desktop Users (Easiest)
+
+**Prerequisites**: Python 3.8+ must be installed and in your PATH
+- **Mac/Linux**: Usually pre-installed as `python3`
+- **Windows**: Download from [python.org](https://python.org) - during installation, check "Add Python to PATH"
+- **Windows Alternative**: If you have `python3` command or you get a related error, you may need to create an alias or use manual setup
+
 1. Download `fabric-model-reader.dxt` (check the repository for the latest .dxt file)
 2. Double-click the `.dxt` file
-3. Click "Install" in Claude Desktop - done!
+3. Click "Install" in Claude Desktop
+4. **Configure authentication** (see Authentication section below)
 
 ### For Other MCP Clients
 
