@@ -2,7 +2,7 @@
 server/
 .vscode/mcp.json
 .vscode/
-manifest.json
+manifest*.json
 icon*.png
 build-dxt.sh
 .dxtignore

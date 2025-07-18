@@ -13,10 +13,21 @@ Basic single-file MCP server for reading and analyzing Fabric semantic models. A
 
 ### For Claude Desktop Users (Easiest)
 
-**Prerequisites**: Python 3.8+ must be installed and in your PATH
-- **Mac/Linux**: Usually pre-installed as `python3`. Use the `_python3` verison.
-- **Windows**: Download from [python.org](https://python.org) - during installation, check "Add Python to PATH". Use the `_python` version.
+**Prerequisites**: 
+1. Python 3.8+ must be installed and in your PATH
+   - **Mac/Linux**: Usually pre-installed as `python3`. Use the `_python3` version.
+   - **Windows**: Download from [python.org](https://python.org) - during installation, check "Add Python to PATH". Use the `_python` version.
 
+2. Install required Python packages:
+   ```bash
+   # For Mac/Linux:
+   pip3 install fastmcp requests keyring
+   
+   # For Windows:
+   pip install fastmcp requests keyring
+   ```
+
+**Installation**:
 1. Download `fabric-model-reader_python3.dxt` or `fabric-model-reader_python.dxt` (check the repository for the latest .dxt file)
 2. Double-click the `.dxt` file
 3. Click "Install" in Claude Desktop
