@@ -54,6 +54,21 @@ Code and docs were created with the help of the following AI models:
 - Gemini 2.5
 
 
-## Disclaimer
+## Security & Privacy Disclaimer
+
+**IMPORTANT**: Users of this software are **solely responsible** for:
+- 🔐 **Securing authentication credentials** and access tokens
+- 🏢 **Compliance** with organizational data security policies
+- 🛡️ **Protecting sensitive data** accessed through this software
+- 📋 **Regulatory compliance** with GDPR, CCPA, and other data privacy laws
+- 🚨 **Implementing access controls** and proper data handling procedures
+
+The authors assume **NO responsibility** for:
+- Data breaches or unauthorized access
+- Privacy violations or data exposure
+- Misuse of organizational data
+- Security incidents resulting from use of this software
+
+## General Disclaimer
 
 THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE USER ASSUMES ALL RESPONSIBILITY AND RISK FOR THE USE OF THIS SOFTWARE.

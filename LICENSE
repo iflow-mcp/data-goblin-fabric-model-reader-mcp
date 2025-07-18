@@ -23,3 +23,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+DATA SECURITY AND PRIVACY DISCLAIMER:
+Users of this software are solely responsible for:
+- Securing their authentication credentials and access tokens
+- Ensuring compliance with their organization's data security policies
+- Protecting sensitive data accessed through this software
+- Complying with all applicable data privacy regulations (GDPR, CCPA, etc.)
+- Implementing appropriate access controls and data handling procedures
+
+The authors assume no responsibility for data breaches, unauthorized access,
+or privacy violations resulting from the use of this software.
