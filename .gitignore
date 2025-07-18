@@ -1,4 +1,6 @@
 .claude/
+server/
+.vscode/
 manifest.json
 icon*.png
 build-dxt.sh
