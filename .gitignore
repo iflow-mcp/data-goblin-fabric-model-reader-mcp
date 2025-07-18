@@ -1,5 +1,5 @@
 .claude/
 manifest.json
-icon.png
+icon*.png
 build-dxt.sh
 .dxtignore
