@@ -1,5 +1,4 @@
-.claude/settings.local.json
-server/
+.claude/
 manifest.json
 icon.png
 build-dxt.sh
