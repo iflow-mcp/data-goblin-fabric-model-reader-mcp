@@ -2,11 +2,19 @@
 
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![MCP](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://github.com/anthropics/mcp)
+[![DXT](https://img.shields.io/badge/DXT-Compatible-orange.svg)](https://github.com/anthropics/dxt)
 [![License](https://img.shields.io/badge/license-Non--Commercial-red.svg)](LICENSE)
 
-Basic single-file MCP server for reading and analyzing Fabric semantic models.
+Basic single-file MCP server for reading and analyzing Fabric semantic models. Available as both a standalone MCP server and a Desktop Extension (DXT).
 
 ## Quick Start
+
+### For Claude Desktop Users (Easiest)
+1. Download `fabric-model-reader.dxt` (check the repository for the latest .dxt file)
+2. Double-click the `.dxt` file
+3. Click "Install" in Claude Desktop - done!
+
+### For Other MCP Clients
 
 1. Install dependencies:
 ```bash
@@ -33,6 +41,11 @@ pip install -r requirements.txt
 
 5. For convenient use, you should use the [Fabric Workspace Reader MCP server](https://github.com/data-goblin/fabric-workspace-reader-mcp) and other supported Microsoft Fabric MCP servers.
 
+### Authentication
+The extension supports three authentication methods:
+- **Azure CLI**: `az login` (recommended)
+- **Environment Variable**: Set `POWERBI_TOKEN`
+- **System Keyring**: Store token securely in system keyring
 
 ## AI References
 Code and docs were created with the help of the following AI models:
