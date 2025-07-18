@@ -7,6 +7,8 @@
 
 Basic single-file MCP server for reading and analyzing Fabric semantic models. Available as both a standalone MCP server and a Desktop Extension (DXT).
 
+**⚠️ IMPORTANT: This extension requires authentication with Microsoft/Azure to access Power BI workspaces. You must authenticate using Azure CLI or provide a Personal Access Token before use.**
+
 ## Quick Start
 
 ### For Claude Desktop Users (Easiest)
