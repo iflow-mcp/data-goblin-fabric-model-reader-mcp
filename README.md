@@ -66,6 +66,58 @@ The extension supports three authentication methods:
 - **Environment Variable**: Set `POWERBI_TOKEN`
 - **System Keyring**: Store token securely in system keyring
 
+## Available Tools
+
+### get_model_definition
+Get the TMDL definition of a semantic model with pagination and filtering support.
+
+**Parameters:**
+- `workspace_id` (required): The workspace ID
+- `dataset_id` (required): The dataset/semantic model ID
+- `file_filter` (optional): Filter for specific files (e.g., 'measures', 'tables/', 'relationships.tmdl')
+- `page` (optional): Page number for pagination. Use either page or file_range, not both.
+- `page_size` (optional, default: 10): Number of files per page
+- `metadata_only` (optional, default: false): If true, returns only file paths without content
+- `file_range` (optional): File range to retrieve (e.g., '1-10', '11-20'). Use either page or file_range, not both.
+
+**Example usage:**
+```
+# Get files 1-10 using file range (recommended for complete retrieval)
+get_model_definition(workspace_id="...", dataset_id="...", file_range="1-10")
+
+# Get files 11-20
+get_model_definition(workspace_id="...", dataset_id="...", file_range="11-20")
+
+# Get first page of model definition
+get_model_definition(workspace_id="...", dataset_id="...")
+
+# Get only measures with file range
+get_model_definition(workspace_id="...", dataset_id="...", file_filter="measure", file_range="1-5")
+
+# View all available files without content
+get_model_definition(workspace_id="...", dataset_id="...", metadata_only=true)
+
+# Navigate to specific page
+get_model_definition(workspace_id="...", dataset_id="...", page=2, page_size=15)
+```
+
+### execute_dax_query
+Execute a DAX query against a Power BI dataset.
+
+**Parameters:**
+- `workspace_id` (required): The workspace ID
+- `dataset_id` (required): The dataset/semantic model ID
+- `query` (required): The DAX query to execute
+
+**Example usage:**
+```
+execute_dax_query(
+    workspace_id="...", 
+    dataset_id="...", 
+    query="EVALUATE SUMMARIZECOLUMNS('Product'[Category], \"@TotalSales\", SUM('Sales'[Amount]))"
+)
+```
+
 ## AI References
 Code and docs were created with the help of the following AI models:
 - Claude Opus 4.0
