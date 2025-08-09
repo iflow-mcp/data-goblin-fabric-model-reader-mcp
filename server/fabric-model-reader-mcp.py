@@ -10,61 +10,16 @@ Example prompts to test this server:
 """
 
 
-#region Auto-install dependencies
-import subprocess
-import sys
-import importlib.util
-
-def check_and_install_package(package_name, import_name=None):
-    """Check if a package is installed, if not, install it."""
-    if import_name is None:
-        import_name = package_name
-    
-    spec = importlib.util.find_spec(import_name)
-    if spec is None:
-        print(f"Installing {package_name}...", file=sys.stderr)
-        try:
-            subprocess.check_call([sys.executable, "-m", "pip", "install", package_name], 
-                                stderr=subprocess.STDOUT)
-            print(f"Successfully installed {package_name}", file=sys.stderr)
-        except subprocess.CalledProcessError as e:
-            print(f"ERROR: Failed to install {package_name}. Please install manually with:", file=sys.stderr)
-            print(f"  pip install {package_name}", file=sys.stderr)
-            print(f"Error details: {str(e)}", file=sys.stderr)
-            sys.exit(1)
-
-# Check and install required packages
-required_packages = [
-    ("fastmcp", "fastmcp"),
-    ("requests", "requests"),
-    ("keyring", "keyring")
-]
-
-for package, import_name in required_packages:
-    check_and_install_package(package, import_name)
-#endregion
-
-
 #region Imports
-# Standard library imports (always available)
+import subprocess
 import json
 import os
 import time
 import base64
+import requests
+import keyring
+from fastmcp import FastMCP
 from typing import Optional, List, Dict, Any, Union
-
-# Third-party imports that may need installation
-try:
-    import requests
-    import keyring
-    from fastmcp import FastMCP
-except ImportError as e:
-    print(f"\nERROR: Missing required Python package: {e}", file=sys.stderr)
-    print("\nTo fix this, please run the following command:", file=sys.stderr)
-    print("  pip install fastmcp requests keyring", file=sys.stderr)
-    print("\nOr if using pip3:", file=sys.stderr)
-    print("  pip3 install fastmcp requests keyring", file=sys.stderr)
-    sys.exit(1)
 #endregion
 
 
