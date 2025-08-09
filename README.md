@@ -6,9 +6,9 @@
 [![PBIR](https://img.shields.io/badge/PBIR-Compatible-blue.svg)](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report?tabs=desktop#definitionpbir)
 [![License](https://img.shields.io/badge/license-Non--Commercial-red.svg)](LICENSE)
 
-Basic single-file MCP server for reading and analyzing Fabric semantic models. Available as both a standalone MCP server and a Desktop Extension (DXT).
+MCP server for reading and analyzing Fabric semantic models. Available as standalone server and Desktop Extension (DXT).
 
-**⚠️ IMPORTANT: This extension requires authentication with Microsoft/Azure to access Power BI workspaces. You must authenticate using Azure CLI or provide a Personal Access Token before use.**
+**Requires authentication to access Power BI workspaces (Azure CLI or Personal Access Token).**
 
 ## Quick Start
 
@@ -29,10 +29,9 @@ Basic single-file MCP server for reading and analyzing Fabric semantic models. A
    ```
 
 **Installation**:
-1. Download `fabric-model-reader_python3.dxt` or `fabric-model-reader_python.dxt` (check the repository for the latest .dxt file)
-2. Double-click the `.dxt` file
-3. Click "Install" in Claude Desktop
-4. **Configure authentication** (see Authentication section below)
+1. Download appropriate `.dxt` file from releases
+2. Double-click to install in Claude Desktop
+3. Configure authentication (see Authentication section)
 
 ### For Other MCP Clients
 
