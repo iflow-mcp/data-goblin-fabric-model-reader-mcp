@@ -1,8 +1,9 @@
 # Fabric Model Reader MCP
 
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![MCP](https://img.shields.io/badge/MCP-Compatible-green.svg)](https://github.com/anthropics/mcp)
+[![MCP Server](https://img.shields.io/badge/MCP%20Server-Compatible-green.svg)](https://github.com/anthropics/mcp)
 [![DXT](https://img.shields.io/badge/DXT-Compatible-orange.svg)](https://github.com/anthropics/dxt)
+[![PBIR](https://img.shields.io/badge/PBIR-Compatible-blue.svg)](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report?tabs=desktop#definitionpbir)
 [![License](https://img.shields.io/badge/license-Non--Commercial-red.svg)](LICENSE)
 
 Basic single-file MCP server for reading and analyzing Fabric semantic models. Available as both a standalone MCP server and a Desktop Extension (DXT).
@@ -58,7 +59,9 @@ pip install -r requirements.txt
 
 4. Start using the server through your MCP client.
 
-5. For convenient use, you should use the [Fabric Workspace Reader MCP server](https://github.com/data-goblin/fabric-workspace-reader-mcp) and other supported Microsoft Fabric MCP servers.
+5. For enhanced functionality, use with related MCP servers:
+   - [Fabric Workspace Reader MCP](https://github.com/data-goblin/fabric-workspace-reader-mcp): Explore workspaces and discover resources
+   - [Fabric Report MCP](https://github.com/data-goblin/fabric-report-mcp): Manage report lifecycle and content manipulation
 
 ### Authentication
 The extension supports three authentication methods:
@@ -118,11 +121,38 @@ execute_dax_query(
 )
 ```
 
-## AI References
-Code and docs were created with the help of the following AI models:
-- Claude Opus 4.0
-- Claude Sonnet 4.0
-- Gemini 2.5
+## How to Contribute
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Make your changes following the existing patterns
+4. Test your changes with sample models
+5. Commit your changes (`git commit -m 'Add amazing feature'`)
+6. Push to the branch (`git push origin feature/amazing-feature`)
+7. Open a Pull Request
+
+## License
+
+This project is licensed under a Non-Commercial License. See [LICENSE](LICENSE) for details.
+
+## Troubleshooting
+
+### Common Issues
+
+**Authentication failures:**
+- Run `az login` to authenticate with Azure CLI
+- Verify you have access to the target Power BI workspace
+- Check that POWERBI_TOKEN environment variable is set correctly
+
+**Model access denied:**
+- Ensure you have read permissions for the semantic model
+- Verify the workspace ID and dataset ID are correct
+- Check that the model is published and accessible
+
+**Large model performance:**
+- Use file filtering to focus on specific TMDL components
+- Implement pagination for models with many files
+- Use metadata_only option to browse structure before downloading content
 
 
 ## Security & Privacy Disclaimer
