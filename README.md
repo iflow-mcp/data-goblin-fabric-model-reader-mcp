@@ -156,18 +156,21 @@ This project is licensed under a Non-Commercial License. See [LICENSE](LICENSE) 
 
 ## Security & Privacy Disclaimer
 
-**IMPORTANT**: Users of this software are **solely responsible** for:
-- 🔐 **Securing authentication credentials** and access tokens
-- 🏢 **Compliance** with organizational data security policies
-- 🛡️ **Protecting sensitive data** accessed through this software
-- 📋 **Regulatory compliance** with GDPR, CCPA, and other data privacy laws
-- 🚨 **Implementing access controls** and proper data handling procedures
+This software was created by me for me. I am sharing it for educational and personal use.
 
-The authors assume **NO responsibility** for:
-- Data breaches or unauthorized access
-- Privacy violations or data exposure
-- Misuse of organizational data
-- Security incidents resulting from use of this software
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE USER ASSUMES ALL RESPONSIBILITY AND RISK FOR THE USE OF THIS SOFTWARE.
+
+**DATA SECURITY AND PRIVACY**: This extension accesses Microsoft Fabric and Power BI data using your provided credentials. The author assumes NO responsibility for data security, privacy, or confidentiality. Users are SOLELY responsible for:
+- Protecting their authentication credentials
+- Ensuring compliance with their organization's data policies
+- Managing access to sensitive or confidential data
+- Any data breaches or unauthorized access resulting from use of this extension
+
+By using this code, you acknowledge that you are fully responsible for all data security and privacy implications.
+
+## AI Disclaimer
+
+The code and docs in this repo were generated with the help of Claude Sonnet 4, Claude Opus 4, and Gemini 2.5 Pro using various agentic coding tools.
 
 ## General Disclaimer
 
