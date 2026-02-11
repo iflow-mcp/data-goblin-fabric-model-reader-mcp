@@ -271,7 +271,7 @@ def get_model_definition(workspace_id: str, dataset_id: str, file_filter: Option
             output.append(f"  file_range='{range_start}-{range_end}'\n")
     else:
         # For page-based navigation
-        # At this point, page is guaranteed to be an int (set to 1 if it was None)
+        # At this point, page is guaranteed to be an int (set to 1 if was None)
         if total_pages > 1 and page is not None:
             if page > 1:
                 output.append(f"← Previous page: Use page={page-1}\n")
@@ -295,9 +295,9 @@ def execute_dax_query(workspace_id: str, dataset_id: str, query: str) -> str:
         'what is the revenue and profit by year and month?',
         'how many customers are there by country?'
     Example DAX queries:
-        "EVALUATE SUMMARIZECOLUMNS('Product'[Category], "@TotalSales", SUM('Sales'[Amount]))", 
-        "EVALUATE SUMMARIZECOLUMNS('Date'[Year], 'Date'[Month], "@Revenue", SUM('Sales'[Revenue]), "@Profit", SUM('Sales'[Profit]))", 
-        "EVALUATE SUMMARIZECOLUMNS('Customer'[Country], "@CustomerCount", COUNTROWS('Customer'))"
+        "EVALUATE SUMMARIZECOLUMNS('Product'[Category], \"@TotalSales\", SUM('Sales'[Amount]))", 
+        "EVALUATE SUMMARIZECOLUMNS('Date'[Year], 'Date'[Month], \"@Revenue\", SUM('Sales'[Revenue]), \"@Profit\", SUM('Sales'[Profit]))", 
+        "EVALUATE SUMMARIZECOLUMNS('Customer'[Country], \"@CustomerCount\", COUNTROWS('Customer'))"
     """
     url = f"{POWERBI_API}/groups/{workspace_id}/datasets/{dataset_id}/executeQueries"
     result = make_request(url, method="POST", data={"queries": [{"query": query}]})
@@ -312,6 +312,10 @@ def execute_dax_query(workspace_id: str, dataset_id: str, query: str) -> str:
 
 
 #region Main Entry Point
-if __name__ == "__main__":
+def main():
+    """Entry point for the MCP server."""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
 #endregion
